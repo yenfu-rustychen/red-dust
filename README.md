@@ -30,13 +30,13 @@ A dust storm forces the crew off Mars. In the scramble one of them is hit by deb
 
 He isn't dead. He has a habitat built for thirty days, a rover with no comms, a crate of potatoes, and the next ship is four years out. **RED DUST** is that story, played rather than watched: the crash, the farm, the drive, the failed resupply, the argument in Houston, and the launch that finally gets him off the ground.
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" width="20%"><h3>12</h3><sub>CHAPTERS</sub></td>
-    <td align="center" width="20%"><h3>561</h3><sub>SOLS ON MARS</sub></td>
-    <td align="center" width="20%"><h3>17</h3><sub>ACHIEVEMENTS</sub></td>
-    <td align="center" width="20%"><h3>12</h3><sub>SUITS TO FIND</sub></td>
-    <td align="center" width="20%"><h3>1</h3><sub>HTML PAGE</sub></td>
+    <td align="center" width="150"><h3>12</h3><sub>CHAPTERS</sub></td>
+    <td align="center" width="150"><h3>561</h3><sub>SOLS ON MARS</sub></td>
+    <td align="center" width="150"><h3>17</h3><sub>ACHIEVEMENTS</sub></td>
+    <td align="center" width="150"><h3>12</h3><sub>SUITS TO FIND</sub></td>
+    <td align="center" width="150"><h3>1</h3><sub>HTML PAGE</sub></td>
   </tr>
 </table>
 
