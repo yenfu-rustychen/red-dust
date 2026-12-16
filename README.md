@@ -9,6 +9,7 @@
 <a href="https://yenfu-rustychen.github.io/red-dust/mars-crash.html#models-code">Models &amp; code</a> &nbsp;·&nbsp;
 <a href="https://yenfu-rustychen.github.io/red-dust/mars-crash.html#creators">Creators &amp; Mars</a>
 
+<b>Made by Mike and Marc</b>: Mike on trailer and story, Marc on picture and code.<br>
 <sub>Free, in the browser. Nothing to download or install. Keyboard and mouse, or a phone held sideways.</sub>
 
 <br><br>
